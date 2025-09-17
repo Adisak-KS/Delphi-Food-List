@@ -1,0 +1,252 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Food Management'
+  ClientHeight = 573
+  ClientWidth = 830
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Panel2: TPanel
+    Left = 0
+    Top = 523
+    Width = 830
+    Height = 50
+    Align = alBottom
+    Color = 16744703
+    ParentBackground = False
+    TabOrder = 0
+    ExplicitLeft = 1
+    ExplicitTop = 526
+    DesignSize = (
+      830
+      50)
+    object Label2: TLabel
+      Left = 19
+      Top = 16
+      Width = 118
+      Height = 17
+      Caption = #3617#3637#3619#3634#3618#3585#3634#3619#3607#3633#3657#3591#3627#3617#3604' : '
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      Layout = tlCenter
+    end
+    object Label3: TLabel
+      Left = 155
+      Top = 14
+      Width = 54
+      Height = 20
+      Caption = #3619#3634#3618#3585#3634#3619
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      Layout = tlCenter
+    end
+    object ItemCountLabel: TLabel
+      Left = 127
+      Top = 16
+      Width = 22
+      Height = 17
+      Alignment = taCenter
+      Caption = '0'
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = []
+      ParentFont = False
+      Layout = tlCenter
+    end
+    object BtnClose: TButton
+      Left = 731
+      Top = 14
+      Width = 75
+      Height = 25
+      Anchors = [akRight, akBottom]
+      Caption = #3611#3636#3604
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = []
+      ParentFont = False
+      TabOrder = 0
+      OnClick = BtnCloseClick
+    end
+  end
+  object Panel3: TPanel
+    Left = 0
+    Top = 50
+    Width = 612
+    Height = 473
+    Align = alClient
+    TabOrder = 1
+    ExplicitLeft = -6
+    ExplicitTop = 35
+    ExplicitWidth = 648
+    ExplicitHeight = 491
+    object GroupBox1: TGroupBox
+      Left = 1
+      Top = 1
+      Width = 610
+      Height = 471
+      Align = alClient
+      Caption = #3619#3634#3618#3585#3634#3619#3629#3634#3627#3634#3619
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 0
+      ExplicitLeft = -3
+      ExplicitTop = -1
+      ExplicitWidth = 646
+      object FoodListBox: TListBox
+        Left = 2
+        Top = 18
+        Width = 606
+        Height = 451
+        Align = alClient
+        Color = clBtnFace
+        Sorted = True
+        TabOrder = 0
+        ExplicitLeft = 1
+        ExplicitTop = 15
+      end
+    end
+  end
+  object Panel4: TPanel
+    Left = 612
+    Top = 50
+    Width = 218
+    Height = 473
+    Align = alRight
+    TabOrder = 2
+    ExplicitLeft = 654
+    ExplicitTop = 35
+    ExplicitHeight = 491
+    object GroupBox2: TGroupBox
+      Left = 1
+      Top = 1
+      Width = 216
+      Height = 471
+      Align = alClient
+      Caption = 'Task'
+      Ctl3D = True
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -13
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentCtl3D = False
+      ParentFont = False
+      TabOrder = 0
+      ExplicitLeft = 3
+      ExplicitTop = -4
+      object BtnAddFood: TButton
+        Left = 16
+        Top = 32
+        Width = 177
+        Height = 33
+        Caption = #3648#3614#3636#3656#3617#3619#3634#3618#3585#3634#3619
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -13
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+        TabOrder = 0
+        OnClick = BtnAddFoodClick
+      end
+      object BtnDeleteFood: TButton
+        Left = 16
+        Top = 71
+        Width = 177
+        Height = 33
+        Caption = #3621#3610#3619#3634#3618#3585#3634#3619' ('#3607#3637#3656#3648#3621#3639#3629#3585')'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -13
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+        TabOrder = 1
+        OnClick = BtnDeleteFoodClick
+      end
+      object BtnClearFood: TButton
+        Left = 16
+        Top = 110
+        Width = 177
+        Height = 33
+        Caption = 'Clear '#3619#3634#3618#3585#3634#3619
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -13
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+        TabOrder = 2
+        OnClick = BtnClearFoodClick
+      end
+      object BtnSaveFood: TButton
+        Left = 16
+        Top = 149
+        Width = 177
+        Height = 33
+        Caption = #3610#3633#3609#3607#3638#3585#3619#3634#3618#3585#3634#3619
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clWindowText
+        Font.Height = -13
+        Font.Name = 'Tahoma'
+        Font.Style = [fsBold]
+        ParentFont = False
+        TabOrder = 3
+        OnClick = BtnSaveFoodClick
+      end
+    end
+  end
+  object Panel1: TPanel
+    Left = 0
+    Top = 0
+    Width = 830
+    Height = 50
+    Align = alTop
+    Color = 8454143
+    ParentBackground = False
+    TabOrder = 3
+    ExplicitWidth = 866
+    object Label1: TLabel
+      Left = 1
+      Top = 1
+      Width = 828
+      Height = 48
+      Align = alClient
+      Alignment = taCenter
+      Caption = #3650#3611#3619#3649#3585#3619#3617#3592#3633#3604#3585#3634#3619#3648#3617#3609#3641#3629#3634#3627#3634#3619
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWindowText
+      Font.Height = -16
+      Font.Name = 'Tahoma'
+      Font.Style = [fsBold]
+      ParentFont = False
+      Layout = tlCenter
+      ExplicitTop = -5
+      ExplicitWidth = 864
+      ExplicitHeight = 50
+    end
+  end
+end
